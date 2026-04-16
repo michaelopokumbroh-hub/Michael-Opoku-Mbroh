@@ -1,11 +1,11 @@
 ## Michael Opoku Mbroh
 
-# Hi, I'm Michael 👋
+# Hi, I'm Michael
 
-🎓 MSc Biomedical Imaging & Radiological Science  
-📍 China Medical University, Taiwan  
+ MSc Biomedical Imaging & Radiological Science  
+ China Medical University, Taiwan  
 
-## 🔬 Research Interests
+##  Research Interests
 - Radiomics
 - Deep Learning in Medical Imaging
 - Tumor Classification & Segmentation
@@ -13,15 +13,15 @@
 - CT (Computed Tomography)
 - Radiology (MRI) Safety
 
-## 🧠 Current Projects
+##  Current Projects
 - Ovarian Tumor Classification using Radiomics
 - U-Net for Medical Image Segmentation
 
-## 🛠 Skills
+##  Skills
 - Python (PyTorch)
 - MATLAB
 - Medical Image Analysis
 - Machine Learning & Deep Learning
 
-## 🎯 Career Goal
+##  Career Goal
 To pursue a PhD in AI-driven Medical Imaging and improve diagnostic accuracy in radiology.
